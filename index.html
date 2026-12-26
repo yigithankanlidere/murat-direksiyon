@@ -1,0 +1,2374 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Murat Kanlıdere — Bursa Özel Direksiyon Eğitimi</title>
+  <meta name="description" content="Murat Kanlıdere ile Bursa'nın tüm ilçelerinde sakin, sabırlı ve birebir özel direksiyon eğitimi. Sıfırdan başlayanlar, trafik korkusu olanlar, park, yokuş kalkışı ve sınav güzergahı hazırlığı.">
+  <meta name="theme-color" content="#FBFBF9">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Paylaşım Bilgileri -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Murat Kanlıdere — Bursa Özel Direksiyon">
+  <meta property="og:title" content="Murat Kanlıdere — Bursa Özel Direksiyon Eğitimi">
+  <meta property="og:description" content="Bursa'da sıfırdan başlayanlar, trafik korkusu olanlar ve sınav hazırlığı için birebir, sakin ve aşamalı özel direksiyon dersleri.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Murat Kanlıdere — Bursa Özel Direksiyon Eğitimi">
+  <meta name="twitter:description" content="Bursa'da birebir, sabırlı ve özgüven odaklı özel direksiyon eğitimi.">
+
+  <!-- Sade SVG Favicon (404 konsol hatasını önler) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318181B'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='none' stroke='%23FBFBF9' stroke-width='2.2'/%3E%3Cpath d='M8.5 16h15M16 16v8' stroke='%23FBFBF9' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%2315803D'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Plus Jakarta Sans (Türkçe karakter destekli) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       Tasarım Değişkenleri — Gündüz Editoryal Palet
+       ============================================================ */
+    :root {
+      --bg: #FBFBF9;
+      --surface: #FFFFFF;
+      --surface-subtle: #F3F3EE;
+      --ink: #18181B;
+      --ink-secondary: #52525B;
+      --ink-muted: #666670;
+      --border: #E4E4E7;
+      --border-strong: #D4D4D8;
+      --accent: #15803D;
+      --accent-hover: #166534;
+      --accent-soft: #F0FDF4;
+      --accent-border: #BBF7D0;
+      --warning-bg: #FEFCE8;
+      --warning-border: #FDE68A;
+      --warning-ink: #713F12;
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-card: 0 1px 2px rgba(24, 24, 27, 0.04), 0 8px 24px -16px rgba(24, 24, 27, 0.08);
+      --shadow-hover: 0 2px 6px rgba(24, 24, 27, 0.05), 0 16px 32px -18px rgba(24, 24, 27, 0.12);
+      --container-max: 1120px;
+      --header-h: 68px;
+      --mobile-bar-h: 76px;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    /* Reset & Temel Tipografi */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 20px);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      padding-bottom: calc(var(--mobile-bar-h) + env(safe-area-inset-bottom, 0px));
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    h1, h2, h3, h4, p, ul, ol, dl, dd {
+      margin: 0;
+    }
+
+    ul, ol {
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: 16px;
+      color: inherit;
+    }
+
+    img, svg {
+      display: block;
+    }
+
+    /* Erişilebilirlik Yardımcıları */
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -64px;
+      z-index: 200;
+      padding: 10px 16px;
+      background: var(--ink);
+      color: #FFFFFF;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 14px;
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Yerleşim İskeleti */
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-inline: 28px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .container {
+        padding-inline: 32px;
+      }
+    }
+
+    .section {
+      padding-block: 64px;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding-block: 88px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .section {
+        padding-block: 104px;
+      }
+    }
+
+    .section-subtle {
+      background-color: var(--surface-subtle);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 640px;
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 768px) {
+      .section-head {
+        margin-bottom: 48px;
+      }
+    }
+
+    .eyebrow {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+      color: var(--ink);
+    }
+
+    .section-lead {
+      margin-top: 14px;
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+    }
+
+    /* Placeholder veri göstergesi (dürüstlük kuralı) */
+    .is-placeholder {
+      color: var(--ink-muted);
+      font-weight: 500;
+      font-size: 0.94em;
+    }
+
+    /* ============================================================
+       Buton Sistemi
+       ============================================================ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn svg {
+      width: 19px;
+      height: 19px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 1px 2px rgba(21, 128, 61, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      box-shadow: 0 4px 14px -4px rgba(21, 128, 61, 0.4);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-subtle);
+      border-color: #A1A1AA;
+    }
+
+    .btn-dark {
+      background-color: var(--ink);
+      color: #FFFFFF;
+      min-height: 40px;
+      padding: 9px 16px;
+      font-size: 14px;
+    }
+
+    .btn-dark:hover {
+      background-color: #27272A;
+    }
+
+    .btn-ghost-sm {
+      background: transparent;
+      color: var(--ink-secondary);
+      border-color: var(--border);
+      min-height: 40px;
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .btn-ghost-sm:hover {
+      color: var(--ink);
+      border-color: var(--border-strong);
+      background-color: var(--surface);
+    }
+
+    /* ============================================================
+       Header
+       ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--header-h);
+      background-color: rgba(251, 251, 249, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+      border-radius: 9px;
+      background-color: var(--ink);
+      display: grid;
+      place-items: center;
+    }
+
+    .brand-mark svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    /* ============================================================
+       Hero
+       ============================================================ */
+    .hero {
+      padding-top: 40px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        padding-top: 64px;
+        padding-bottom: 80px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero {
+        padding-top: 84px;
+        padding-bottom: 96px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+        gap: 64px;
+      }
+    }
+
+    .hero-eyebrow {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .hero-eyebrow-line {
+      width: 24px;
+      height: 2px;
+      background-color: var(--accent);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 5.2vw, 3.65rem);
+      font-weight: 800;
+      letter-spacing: -0.038em;
+      line-height: 1.09;
+      color: var(--ink);
+      max-width: 14ch;
+    }
+
+    .hero-sub {
+      margin-top: 20px;
+      font-size: clamp(1rem, 1.5vw, 1.125rem);
+      line-height: 1.7;
+      color: var(--ink-secondary);
+      max-width: 54ch;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 480px) {
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+    }
+
+    .hero-meta-note {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 18px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .trust-point {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .trust-point svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Hero Sağ Kart: Özet & Minimal Yol Çizgisi */
+    .hero-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .hero-card-visual {
+      background-color: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px 0;
+      position: relative;
+    }
+
+    .hero-card-visual-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      margin-bottom: 8px;
+    }
+
+    .hero-road-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-card-body {
+      padding: 22px 24px 24px;
+    }
+
+    .quick-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .quick-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block: 13px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .quick-row:first-child {
+      padding-top: 2px;
+    }
+
+    .quick-row:last-child {
+      border-bottom: none;
+      padding-bottom: 2px;
+    }
+
+    .quick-label {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    .quick-value {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      text-align: right;
+    }
+
+    .quick-value a {
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .quick-value a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* ============================================================
+       Bölüm 3: Kimler İçin (4 Kart)
+       ============================================================ */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 680px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+    }
+
+    .focus-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    @media (min-width: 768px) {
+      .focus-card {
+        padding: 30px;
+      }
+    }
+
+    .focus-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-2px);
+    }
+
+    .focus-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .focus-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+    }
+
+    .focus-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .focus-index {
+      font-size: 13px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .focus-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .focus-desc {
+      margin-top: 10px;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      flex: 1;
+    }
+
+    .focus-cta {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: color 0.15s ease, gap 0.15s ease;
+    }
+
+    .focus-cta:hover {
+      color: var(--accent);
+      gap: 10px;
+    }
+
+    .focus-cta svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    /* ============================================================
+       Bölüm 4: Nasıl İşler (3 Adım)
+       ============================================================ */
+    .steps-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .steps-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 32px;
+      }
+
+      .steps-list::before {
+        content: "";
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        right: calc(33.333% + 20px);
+        height: 1px;
+        background-color: var(--border-strong);
+        z-index: 0;
+      }
+    }
+
+    .step-item {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    @media (min-width: 768px) {
+      .step-item {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+
+    .step-number {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1.5px solid var(--ink);
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .step-content {
+      min-width: 0;
+    }
+
+    .step-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.32;
+      color: var(--ink);
+    }
+
+    .step-desc {
+      margin-top: 8px;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+    }
+
+    /* ============================================================
+       Bölüm 5: Şeffaf Bilgi & Hizmet Bölgeleri
+       ============================================================ */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 640px) {
+      .info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .info-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .info-cell {
+      padding: 20px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .info-cell:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 640px) {
+      .info-cell {
+        border-right: 1px solid var(--border);
+      }
+      .info-cell:nth-child(2n) {
+        border-right: none;
+      }
+      .info-cell:nth-last-child(-n+2) {
+        border-bottom: none;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .info-cell:nth-child(2n) {
+        border-right: 1px solid var(--border);
+      }
+      .info-cell:nth-child(4n) {
+        border-right: none;
+      }
+      .info-cell:nth-last-child(-n+4) {
+        border-bottom: none;
+      }
+      .info-cell {
+        padding: 24px;
+      }
+    }
+
+    .info-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-secondary);
+    }
+
+    .info-value {
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .info-footnote {
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .info-footnote svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* ============================================================
+       Bölüm 6: Sık Sorulan Sorular (Akordeon)
+       ============================================================ */
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    @media (min-width: 960px) {
+      .faq-layout {
+        grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+        gap: 64px;
+        align-items: start;
+      }
+
+      .faq-layout .section-head {
+        position: sticky;
+        top: calc(var(--header-h) + 32px);
+        margin-bottom: 0;
+      }
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 20px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      cursor: pointer;
+      transition: color 0.15s ease;
+    }
+
+    .faq-trigger:hover {
+      color: var(--accent);
+    }
+
+    .faq-question {
+      font-size: 16.5px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.4;
+      color: inherit;
+    }
+
+    .faq-toggle-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: var(--ink);
+      background-color: var(--surface);
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.22s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-toggle-icon {
+      background-color: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+      transform: rotate(45deg);
+    }
+
+    .faq-toggle-icon svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .faq-panel-wrap {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.26s ease;
+    }
+
+    .faq-item.is-open .faq-panel-wrap {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding: 0 40px 22px 4px;
+      font-size: 15.5px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+    }
+
+    /* ============================================================
+       Bölüm 7: İletişim / WhatsApp Mesaj Oluşturucu
+       ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+        gap: 32px;
+      }
+    }
+
+    .form-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 640px) {
+      .form-card {
+        padding: 32px;
+      }
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+
+    .field-group:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .field-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .field-optional {
+      font-weight: 400;
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+
+    .field-control {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 14px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background-color: var(--surface);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.4;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      appearance: none;
+    }
+
+    .field-control::placeholder {
+      color: #8A8A93;
+    }
+
+    .field-control:hover {
+      border-color: #A1A1AA;
+    }
+
+    .field-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.14);
+    }
+
+    .select-wrap {
+      position: relative;
+    }
+
+    .select-wrap select {
+      padding-right: 40px;
+      cursor: pointer;
+    }
+
+    .select-chevron {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--ink-secondary);
+      pointer-events: none;
+    }
+
+    textarea.field-control {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .custom-topic-wrap {
+      display: none;
+      margin-top: 12px;
+    }
+
+    .custom-topic-wrap.is-visible {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .form-helper {
+      margin-top: 16px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    /* Canlı Mesaj Önizleme Kartı */
+    .preview-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 640px) {
+      .preview-card {
+        padding: 32px;
+      }
+    }
+
+    .preview-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .preview-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+    }
+
+    .preview-status {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .preview-status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background-color: var(--accent);
+    }
+
+    .wa-canvas {
+      background-color: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .wa-bubble {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 12px 12px 4px 12px;
+      padding: 14px 16px;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--ink);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .wa-meta {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+
+    .wa-meta svg {
+      width: 14px;
+      height: 14px;
+      color: var(--accent);
+    }
+
+    .preview-actions {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .preview-actions .btn-primary {
+      width: 100%;
+    }
+
+    .preview-secondary-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .direct-call-link {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .direct-call-link strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .direct-call-link:hover strong {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .inline-notice {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .inline-notice.is-visible {
+      display: block;
+    }
+
+    .inline-notice.is-warning {
+      background-color: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-ink);
+    }
+
+    .inline-notice.is-success {
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: #14532D;
+    }
+
+    /* ============================================================
+       Footer
+       ============================================================ */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--bg);
+      padding-top: 44px;
+      padding-bottom: 40px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (min-width: 768px) {
+      .footer-top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+    }
+
+    .footer-brand-name {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .footer-brand-sub {
+      margin-top: 4px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-contact {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-contact a {
+      color: var(--ink);
+      font-weight: 600;
+      width: fit-content;
+    }
+
+    .footer-contact a:hover {
+      color: var(--accent);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-nav a:hover {
+      color: var(--ink);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 640px) {
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    /* ============================================================
+       Mobil Sabit Alt Aksiyon Çubuğu
+       ============================================================ */
+    .mobile-action-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 10px;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      background-color: rgba(251, 251, 249, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 18px rgba(24, 24, 27, 0.06);
+    }
+
+    .mobile-action-bar .btn {
+      min-height: 48px;
+      padding: 10px 12px;
+      font-size: 14.5px;
+      width: 100%;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-action-bar {
+        display: none;
+      }
+    }
+
+    /* Mobil Global Bildirim (Placeholder uyarısı gerektiğinde) */
+    .toast-notice {
+      display: none;
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: calc(var(--mobile-bar-h) + 12px + env(safe-area-inset-bottom, 0px));
+      z-index: 70;
+      max-width: 460px;
+      margin-inline: auto;
+      padding: 12px 16px;
+      background-color: var(--ink);
+      color: #FFFFFF;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      line-height: 1.45;
+      box-shadow: 0 10px 30px rgba(24, 24, 27, 0.24);
+    }
+
+    .toast-notice.is-visible {
+      display: block;
+    }
+
+    @media (min-width: 768px) {
+      .toast-notice {
+        bottom: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">İçeriğe atla</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#baslangic" class="brand" aria-label="Ana sayfaya dön">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FBFBF9" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="8.25"/>
+            <path d="M4.2 12h15.6M12 12v8"/>
+            <circle cx="12" cy="12" r="2.2" fill="#22C55E" stroke="none"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-config="INSTRUCTOR_NAME">Murat Kanlıdere</span>
+          <span class="brand-sub">Bursa Özel Direksiyon</span>
+        </span>
+      </a>
+
+      <a href="#iletisim" class="btn btn-dark" id="header-cta">Randevu Al</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="baslangic" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">
+            <span class="hero-eyebrow-line" aria-hidden="true"></span>
+            <span>Bursa · Birebir Direksiyon Eğitimi</span>
+          </p>
+          <h1 class="hero-title" id="hero-heading">Trafikte özgüvenle araç kullanın.</h1>
+          <p class="hero-sub">
+            Sıfırdan başlayanlar, ehliyeti olup trafik korkusu yaşayanlar ve park, şehir içi akış ya da sınav güzergahı pratiği arayanlar için Bursa'nın tüm ilçelerinde sakin ve sabırlı birebir direksiyon dersleri. Kendi hızınızda, baskı hissetmeden adım adım ilerleyerek sürüş hakimiyetinizi güçlendirin.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#iletisim" class="btn btn-primary" id="hero-wa-btn" data-wa-link="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3.5 20.5l1.35-4.95A8.5 8.5 0 1 1 8.45 19.2L3.5 20.5z"/>
+                <path d="M9.4 9.5c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.3l.7 1.6c.1.2.1.5-.1.7l-.5.5c-.1.2-.1.4 0 .6.4.8 1.2 1.6 2 2 .2.1.4.1.6 0l.5-.5c.2-.2.5-.2.7-.1l1.6.7c.2.1.3.3.3.5v.5c0 .3-.1.6-.5.8-.6.3-1.4.4-2.1.2-1.4-.4-2.9-1.4-4-2.6-1.1-1.1-2-2.6-2.4-4-.2-.7-.1-1.5.2-2.1z"/>
+              </svg>
+              <span>WhatsApp'tan Yaz</span>
+            </a>
+            <a href="#kimler-icin" class="btn btn-secondary">
+              <span>Ders Programlarını Gör</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-note" aria-label="Temel eğitim özellikleri">
+            <span class="trust-point">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"/>
+              </svg>
+              <span>Birebir ve sakin tempo</span>
+            </span>
+            <span class="trust-point">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 1 1 13 0C18.5 15.4 12 21 12 21z"/>
+                <circle cx="12" cy="10.5" r="2.2"/>
+              </svg>
+              <span data-config="SERVICE_AREAS">Bursa (Tüm İlçeler)</span>
+            </span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Hızlı iletişim ve ders özeti">
+          <div class="hero-card-visual" aria-hidden="true">
+            <div class="hero-card-visual-label">
+              <span>Güzergah Özeti</span>
+              <span>Bursa Geneli</span>
+            </div>
+            <svg class="hero-road-svg" viewBox="0 0 420 118" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M-8 104 C 66 104, 88 26, 178 40 C 266 54, 286 92, 356 46 C 382 29, 404 26, 428 26" stroke="#D4D4D8" stroke-width="22" stroke-linecap="round"/>
+              <path d="M-8 104 C 66 104, 88 26, 178 40 C 266 54, 286 92, 356 46 C 382 29, 404 26, 428 26" stroke="#FBFBF9" stroke-width="2" stroke-dasharray="10 10" stroke-linecap="round"/>
+              <circle cx="72" cy="72" r="6" fill="#18181B"/>
+              <circle cx="72" cy="72" r="11" stroke="#18181B" stroke-opacity="0.18" stroke-width="1.5"/>
+              <circle cx="206" cy="46" r="5" fill="#52525B"/>
+              <circle cx="356" cy="46" r="7" fill="#15803D"/>
+              <circle cx="356" cy="46" r="14" stroke="#15803D" stroke-opacity="0.24" stroke-width="2"/>
+            </svg>
+          </div>
+
+          <div class="hero-card-body">
+            <dl class="quick-list">
+              <div class="quick-row">
+                <dt class="quick-label">Eğitmen</dt>
+                <dd class="quick-value" data-config="INSTRUCTOR_NAME">Murat Kanlıdere</dd>
+              </div>
+              <div class="quick-row">
+                <dt class="quick-label">Hizmet Bölgesi</dt>
+                <dd class="quick-value" data-config="SERVICE_AREAS">Bursa (Tüm İlçeler)</dd>
+              </div>
+              <div class="quick-row">
+                <dt class="quick-label">Telefon</dt>
+                <dd class="quick-value">
+                  <a href="#iletisim" data-tel-link="true" data-config="PHONE_DISPLAY">+90 535 810 83 16</a>
+                </dd>
+              </div>
+              <div class="quick-row">
+                <dt class="quick-label">Çalışma Saatleri</dt>
+                <dd class="quick-value" data-config="WORKING_HOURS">[Günler / Saat Aralığı]</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Kimler İçin (4 Kart) -->
+    <section class="section" id="kimler-icin" aria-labelledby="focus-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Kimler İçin?</span>
+          <h2 class="section-title" id="focus-heading">İhtiyacınıza göre şekillenen çalışma alanları</h2>
+          <p class="section-lead">
+            Her sürücünün başlangıç noktası farklıdır. Ders planı, mevcut alışkanlıklarınıza ve kendinizi en rahat hissetmediğiniz konulara göre belirlenir.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="focus-card">
+            <div class="focus-card-top">
+              <span class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="8.5"/>
+                  <path d="M4.2 12h15.6M12 12v8.2"/>
+                  <circle cx="12" cy="12" r="1.8"/>
+                </svg>
+              </span>
+              <span class="focus-index">01</span>
+            </div>
+            <h3 class="focus-title">Sıfırdan Başlayanlar</h3>
+            <p class="focus-desc">
+              Direksiyon başına ilk kez geçenler için koltuk-ayna ayarından başlayarak kalkış, duruş, vites geçişi, şerit takibi ve temel trafik okuma alışkanlıklarını sakin ortamda kazandırıyoruz.
+            </p>
+            <a href="#iletisim" class="focus-cta" data-select-topic="Sıfırdan Başlayanlar">
+              <span>Bu konuyu konuşalım</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="focus-card">
+            <div class="focus-card-top">
+              <span class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l7.5 3.3v5.4c0 4.6-3.1 7.9-7.5 9.3-4.4-1.4-7.5-4.7-7.5-9.3V6.3L12 3z"/>
+                  <path d="M8.8 12.2l2.1 2.1 4.4-4.5"/>
+                </svg>
+              </span>
+              <span class="focus-index">02</span>
+            </div>
+            <h3 class="focus-title">Ehliyeti Olup Trafik Korkusu Olanlar</h3>
+            <p class="focus-desc">
+              Ehliyetinizi uzun süre önce almış ya da yoğun trafikte tedirgin hissediyor olabilirsiniz. Sakin sokaklardan ana arterlere aşamalı geçiş yaparak direksiyonda tekrar rahat ve kontrollü hissetmenizi sağlıyoruz.
+            </p>
+            <a href="#iletisim" class="focus-cta" data-select-topic="Ehliyeti Olup Trafik Korkusu Olanlar (Pratik & Özgüven)">
+              <span>Bu konuyu konuşalım</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="focus-card">
+            <div class="focus-card-top">
+              <span class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="3"/>
+                  <path d="M9.5 16V8h3.2a2.5 2.5 0 0 1 0 5H9.5"/>
+                </svg>
+              </span>
+              <span class="focus-index">03</span>
+            </div>
+            <h3 class="focus-title">Park, Yokuş Kalkışı &amp; Şehir İçi Akış</h3>
+            <p class="focus-desc">
+              Paralel park, L park, dar sokak manevraları, yokuşta geri kaydırmadan kalkış ve Bursa'nın kavşak-dönel akışına uyum için gerçek sokak koşullarında tekrarlı ve anlaşılır pratik yapıyoruz.
+            </p>
+            <a href="#iletisim" class="focus-cta" data-select-topic="Park, Yokuş Kalkışı & Şehir İçi Akış">
+              <span>Bu konuyu konuşalım</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="focus-card">
+            <div class="focus-card-top">
+              <span class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="18" r="2.2"/>
+                  <circle cx="18" cy="6" r="2.2"/>
+                  <path d="M8.2 18h3.3a3 3 0 0 0 3-3V9a3 3 0 0 1 1.3-2.5"/>
+                </svg>
+              </span>
+              <span class="focus-index">04</span>
+            </div>
+            <h3 class="focus-title">Sınav Güzergahı Hazırlığı</h3>
+            <p class="focus-desc">
+              Direksiyon sınavına girmeden önce Bursa'daki güzergah düzenine, istasyon kurallarına, sinyal alışkanlıklarına ve ayna kontrollerine yönelik hedefe odaklı sürüş provası yapıyoruz.
+            </p>
+            <a href="#iletisim" class="focus-cta" data-select-topic="Sınav Güzergahı Hazırlığı">
+              <span>Bu konuyu konuşalım</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nasıl İşler (3 Adım) -->
+    <section class="section section-subtle" id="nasil-isler" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nasıl İşler?</span>
+          <h2 class="section-title" id="steps-heading">Üç sade adımda eğitime başlayın</h2>
+          <p class="section-lead">
+            Karmaşık kayıt süreçleri olmadan, doğrudan eğitmeninizle konuşarak size en uygun planı oluşturabilirsiniz.
+          </p>
+        </div>
+
+        <ol class="steps-list">
+          <li class="step-item">
+            <span class="step-number" aria-hidden="true">1</span>
+            <div class="step-content">
+              <h3 class="step-title">WhatsApp'tan kısa görüşme &amp; seviye belirleme</h3>
+              <p class="step-desc">
+                Mevcut sürüş deneyiminizi ve en çok zorlandığınız konuları kısaca yazın; nereden başlamamız gerektiğini birlikte değerlendirelim.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <span class="step-number" aria-hidden="true">2</span>
+            <div class="step-content">
+              <h3 class="step-title">Bursa'da uygun saat &amp; güzergah planı</h3>
+              <p class="step-desc">
+                Bulunduğunuz ilçe, size uyan gün-saat aralığı ve çalışma hedefinize göre ders takvimini ve buluşma noktasını netleştirelim.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <span class="step-number" aria-hidden="true">3</span>
+            <div class="step-content">
+              <h3 class="step-title">Birebir, sakin ve aşamalı direksiyon eğitimi</h3>
+              <p class="step-desc">
+                Acele ettirmeden, hatayı sakinlikle göstererek temel kontrollerden şehir içi akışa kadar adım adım özgüveninizi inşa edelim.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Şeffaf Bilgiler / Hizmet Bölgeleri -->
+    <section class="section" id="bilgiler" aria-labelledby="info-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Hizmet Bilgileri</span>
+          <h2 class="section-title" id="info-heading">Şeffaf ve net ders detayları</h2>
+          <p class="section-lead">
+            Eğitim aracı, vites seçeneği, süre ve güncel ücret bilgilerini planlama öncesinde doğrudan teyit edebilirsiniz.
+          </p>
+        </div>
+
+        <dl class="info-grid">
+          <div class="info-cell">
+            <dt class="info-label">Eğitmen</dt>
+            <dd class="info-value" data-config="INSTRUCTOR_NAME">Murat Kanlıdere</dd>
+          </div>
+          <div class="info-cell">
+            <dt class="info-label">Hizmet Bölgesi</dt>
+            <dd class="info-value" data-config="SERVICE_AREAS">Bursa (Tüm İlçeler)</dd>
+          </div>
+          <div class="info-cell">
+            <dt class="info-label">Vites Tipi</dt>
+            <dd class="info-value" data-config="TRANSMISSION">[Manuel / Otomatik / Her İkisi]</dd>
+          </div>
+          <div class="info-cell">
+            <dt class="info-label">Araç Bilgisi</dt>
+            <dd class="info-value" data-config="CAR_INFO">[Araç Marka / Model / Çift Pedal Bilgisi]</dd>
+          </div>
+          <div class="info-cell">
+            <dt class="info-label">Ders Süresi</dt>
+            <dd class="info-value" data-config="LESSON_DURATION">[Ders Süresi, örn. 60 dk]</dd>
+          </div>
+          <div class="info-cell">
+            <dt class="info-label">Ücret Bilgisi</dt>
+            <dd class="info-value" data-config="LESSON_PRICE">[Ücret Bilgisi / WhatsApp'tan Sorun]</dd>
+          </div>
+          <div class="info-cell">
+            <dt class="info-label">Deneyim</dt>
+            <dd class="info-value" data-config="EXPERIENCE_YEARS" data-config-format="experience">[Yıl]</dd>
+          </div>
+          <div class="info-cell">
+            <dt class="info-label">Çalışma Saatleri</dt>
+            <dd class="info-value" data-config="WORKING_HOURS">[Günler / Saat Aralığı]</dd>
+          </div>
+        </dl>
+
+        <p class="info-footnote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 11v5M12 8h.01"/>
+          </svg>
+          <span id="info-status-note">Köşeli parantez içindeki alanlar güncellenmeden önce kesin bilgi olarak alınmamalıdır; güncel detaylar için WhatsApp veya telefon üzerinden doğrudan sorabilirsiniz.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Sık Sorulan Sorular -->
+    <section class="section section-subtle" id="sik-sorulan-sorular" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <div class="section-head">
+          <span class="eyebrow">Sık Sorulan Sorular</span>
+          <h2 class="section-title" id="faq-heading">Merak edilen sorular</h2>
+          <p class="section-lead">
+            İlk görüşmeden önce öğrencilerin en sık sorduğu sorulara kısa ve açık yanıtlar.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-accordion">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-1" aria-expanded="false" aria-controls="faq-panel-1">
+                <span class="faq-question">Derslerde kendi aracım mı yoksa eğitmenin aracı mı kullanılıyor?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel-wrap" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Hangi araçla çalışılacağı seviyenize ve ihtiyacınıza göre ilk görüşmede birlikte netleştirilir. Kendi aracına alışmak isteyen ehliyetli sürücülerle uygun şartlarda kendi araçlarıyla pratik planlanabilir; eğitim aracı ve çift pedal detayları için yukarıdaki bilgi bölümüne bakabilir veya WhatsApp'tan doğrudan sorabilirsiniz.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+                <span class="faq-question">Ehliyetim var ama trafik korkum olduğu için pratik istiyorum, uygun mu?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel-wrap" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Evet, derslerin önemli bir bölümü tam olarak bu ihtiyaç için planlanır. İlk etapta sizi yormayan sakin güzergahlarda araç hakimiyetini tazeler, kendinizi hazır hissettikçe yoğun trafik, kavşak ve park senaryolarına aşamalı olarak geçeriz.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+                <span class="faq-question">Kaç derste trafiğe çıkıp alışırım?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel-wrap" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Bunun herkes için geçerli sabit bir sayısı yoktur; daha önceki sürüş tecrübeniz, trafikteki rahatlık düzeyiniz ve ders sıklığınız süreyi belirler. Gerçekçi bir planı, kısa ön görüşme ve ilk ders gözleminden sonra birlikte oluşturmak en doğru yaklaşımdır.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+                <span class="faq-question">Bursa'daki direksiyon sınav güzergahlarında çalışıyor muyuz?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel-wrap" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Evet. Sınav hazırlığı isteyen öğrencilerle Bursa'daki direksiyon sınavı kurallarına uygun olarak park istasyonları, ani fren, yokuş kalkışı ve güzergah düzeni üzerinde tekrarlı prova yapılır. Buluşma noktası sınava gireceğiniz bölgeye göre önceden planlanır.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5">
+                <span class="faq-question">Ders iptal veya erteleme nasıl yapılıyor?</span>
+                <span class="faq-toggle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq-panel-wrap" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">
+                  Programınızda bir değişiklik olduğunda WhatsApp'tan yazarak veya telefonla önceden haber vermeniz yeterlidir. İptal ve erteleme koşulları ile yeni ders saati planlaması ilk görüşmede karşılıklı olarak netleştirilir.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim / WhatsApp Mesaj Oluşturucu -->
+    <section class="section" id="iletisim" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">İletişim &amp; Randevu</span>
+          <h2 class="section-title" id="contact-heading">WhatsApp mesajınızı saniyeler içinde hazırlayın</h2>
+          <p class="section-lead">
+            Aşağıdaki kısa bilgileri doldurun; hazır mesajınız sağda (mobilde altta) anında oluşsun ve tek dokunuşla WhatsApp üzerinden iletin.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="form-card" id="wa-builder-form" novalidate>
+            <div class="field-group">
+              <label for="input-name" class="field-label">Ad Soyad</label>
+              <input
+                type="text"
+                id="input-name"
+                name="fullName"
+                class="field-control"
+                placeholder="Örn. Ayşe Yılmaz"
+                autocomplete="name"
+              >
+            </div>
+
+            <div class="field-group">
+              <label for="input-phone" class="field-label">
+                Telefon <span class="field-optional">(isteğe bağlı)</span>
+              </label>
+              <input
+                type="tel"
+                id="input-phone"
+                name="phone"
+                class="field-control"
+                placeholder="Örn. 05xx xxx xx xx"
+                autocomplete="tel"
+                inputmode="tel"
+              >
+            </div>
+
+            <div class="field-group">
+              <label for="input-topic" class="field-label">Ne Çalışmak İstiyorsunuz?</label>
+              <div class="select-wrap">
+                <select id="input-topic" name="topic" class="field-control">
+                  <option value="Sıfırdan Başlayanlar">Sıfırdan Başlayanlar</option>
+                  <option value="Ehliyeti Olup Trafik Korkusu Olanlar (Pratik & Özgüven)">Ehliyeti Olup Trafik Korkusu Olanlar (Pratik &amp; Özgüven)</option>
+                  <option value="Park, Yokuş Kalkışı & Şehir İçi Akış">Park, Yokuş Kalkışı &amp; Şehir İçi Akış</option>
+                  <option value="Sınav Güzergahı Hazırlığı">Sınav Güzergahı Hazırlığı</option>
+                  <option value="Diğer / Özel İstek">Diğer / Özel İstek (kendim yazacağım)</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+
+              <div class="custom-topic-wrap" id="custom-topic-wrap">
+                <label for="input-custom-topic" class="field-label">Kısa notunuz</label>
+                <textarea
+                  id="input-custom-topic"
+                  name="customTopic"
+                  class="field-control"
+                  placeholder="Örn. Nilüfer civarında otomatik vites park pratiği yapmak istiyorum."
+                ></textarea>
+              </div>
+            </div>
+
+            <p class="form-helper">
+              Bilgileriniz herhangi bir sunucuya kaydedilmez; yalnızca WhatsApp mesaj taslağınızı oluşturmak için tarayıcınızda kullanılır.
+            </p>
+          </form>
+
+          <div class="preview-card" aria-label="Canlı WhatsApp mesaj önizlemesi">
+            <div class="preview-header">
+              <span class="preview-title">Mesaj Önizlemesi</span>
+              <span class="preview-status">
+                <span class="preview-status-dot" aria-hidden="true"></span>
+                <span>Anlık güncellenir</span>
+              </span>
+            </div>
+
+            <div class="wa-canvas">
+              <div class="wa-bubble" id="wa-preview-text" aria-live="polite"></div>
+              <div class="wa-meta" aria-hidden="true">
+                <span>WhatsApp taslağı</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 13l4 4L15 8"/>
+                  <path d="M9 13l4 4 9-9"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="preview-actions">
+              <button type="submit" form="wa-builder-form" class="btn btn-primary" id="wa-submit-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3.5 20.5l1.35-4.95A8.5 8.5 0 1 1 8.45 19.2L3.5 20.5z"/>
+                  <path d="M9.4 9.5c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.3l.7 1.6c.1.2.1.5-.1.7l-.5.5c-.1.2-.1.4 0 .6.4.8 1.2 1.6 2 2 .2.1.4.1.6 0l.5-.5c.2-.2.5-.2.7-.1l1.6.7c.2.1.3.3.3.5v.5c0 .3-.1.6-.5.8-.6.3-1.4.4-2.1.2-1.4-.4-2.9-1.4-4-2.6-1.1-1.1-2-2.6-2.4-4-.2-.7-.1-1.5.2-2.1z"/>
+                </svg>
+                <span>WhatsApp'ta Aç ve Gönder</span>
+              </button>
+
+              <div class="preview-secondary-row">
+                <button type="button" class="btn btn-ghost-sm" id="copy-msg-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px;" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2"/>
+                    <path d="M5 15V6a2 2 0 0 1 2-2h9"/>
+                  </svg>
+                  <span id="copy-btn-label">Mesajı Kopyala</span>
+                </button>
+
+                <a href="#iletisim" class="direct-call-link" data-tel-link="true">
+                  <span>Veya arayın:</span>
+                  <strong data-config="PHONE_DISPLAY">+90 535 810 83 16</strong>
+                </a>
+              </div>
+            </div>
+
+            <div class="inline-notice" id="form-notice" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand-name" data-config="INSTRUCTOR_NAME">Murat Kanlıdere</p>
+          <p class="footer-brand-sub">Bursa Özel Direksiyon Eğitimi</p>
+          <div class="footer-contact">
+            <span data-config="SERVICE_AREAS">Bursa (Tüm İlçeler)</span>
+            <a href="#iletisim" data-tel-link="true" data-config="PHONE_DISPLAY">+90 535 810 83 16</a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Alt menü">
+          <a href="#kimler-icin">Kimler İçin?</a>
+          <a href="#nasil-isler">Nasıl İşler?</a>
+          <a href="#bilgiler">Hizmet Bilgileri</a>
+          <a href="#sik-sorulan-sorular">SSS</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> <span data-config="INSTRUCTOR_NAME">Murat Kanlıdere</span>. Tüm hakları saklıdır.</p>
+        <p>Ders detayları ve saat planlaması görüşme sırasında netleştirilir.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobil Sabit Alt Aksiyon Çubuğu (768px ve üzeri ekranlarda gizlenir) -->
+  <div class="mobile-action-bar" role="region" aria-label="Hızlı iletişim çubuğu">
+    <a href="#iletisim" class="btn btn-primary" id="sticky-wa-btn" data-wa-link="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3.5 20.5l1.35-4.95A8.5 8.5 0 1 1 8.45 19.2L3.5 20.5z"/>
+        <path d="M9.4 9.5c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.3l.7 1.6c.1.2.1.5-.1.7l-.5.5c-.1.2-.1.4 0 .6.4.8 1.2 1.6 2 2 .2.1.4.1.6 0l.5-.5c.2-.2.5-.2.7-.1l1.6.7c.2.1.3.3.3.5v.5c0 .3-.1.6-.5.8-.6.3-1.4.4-2.1.2-1.4-.4-2.9-1.4-4-2.6-1.1-1.1-2-2.6-2.4-4-.2-.7-.1-1.5.2-2.1z"/>
+      </svg>
+      <span>WhatsApp'tan Yaz</span>
+    </a>
+
+    <a href="#iletisim" class="btn btn-secondary" id="sticky-call-btn" data-tel-link="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Hemen Ara</span>
+    </a>
+  </div>
+
+  <!-- Geçici bildirim (placeholder numara koruması için) -->
+  <div class="toast-notice" id="toast-notice" role="status" aria-live="polite"></div>
+
+  <script>
+    /**
+     * ============================================================
+     * DÜZENLENEBİLİR BİLGİLER (CONFIG)
+     * ------------------------------------------------------------
+     * Sayfadaki tüm eğitmen ve ders bilgileri bu tek nesneden
+     * otomatik olarak doldurulur. Köşeli parantez [...] içindeki
+     * alanları yayına almadan önce gerçek bilgilerle güncelleyin.
+     * ============================================================
+     */
+    const CONFIG = {
+      // Eğitmenin adı soyadı
+      INSTRUCTOR_NAME: "Murat Kanlıdere",
+
+      // Ekranda gösterilecek ve tel: bağlantısında kullanılacak telefon numarası
+      PHONE_DISPLAY: "+90 535 810 83 16",
+
+      // WhatsApp numarası: sadece rakamlar ve ülke kodu ile (örn. "905xxxxxxxxx")
+      WHATSAPP_NUMBER: "905358108316",
+
+      // Vites tipi (örn. "Manuel", "Otomatik" veya "Manuel & Otomatik")
+      TRANSMISSION: "[Manuel / Otomatik / Her İkisi]",
+
+      // Hizmet verilen Bursa bölgeleri
+      SERVICE_AREAS: "Bursa (Tüm İlçeler)",
+
+      // Araç marka, model, yıl ve çift pedal bilgisi
+      CAR_INFO: "[Araç Marka / Model / Çift Pedal Bilgisi]",
+
+      // Tek ders süresi (örn. "60 dk" veya "2 x 45 dk")
+      LESSON_DURATION: "[Ders Süresi, örn. 60 dk]",
+
+      // Ders ücreti bilgisi (örn. güncel ücret veya "WhatsApp'tan Sorun")
+      LESSON_PRICE: "[Ücret Bilgisi / WhatsApp'tan Sorun]",
+
+      // Eğitmenlik / sürüş eğitimi deneyimi (örn. "15 yıl" veya sadece "15")
+      EXPERIENCE_YEARS: "[Yıl]",
+
+      // Çalışma günleri ve saat aralığı (örn. "Hafta içi & Cumartesi, 09:00 – 19:00")
+      WORKING_HOURS: "[Günler / Saat Aralığı]"
+    };
+
+    (function () {
+      "use strict";
+
+      function isPlaceholder(value) {
+        if (typeof value !== "string") return true;
+        const trimmed = value.trim();
+        return trimmed === "" || (trimmed.includes("[") && trimmed.includes("]"));
+      }
+
+      function digitsOnly(value) {
+        return String(value || "").replace(/\D+/g, "");
+      }
+
+      function isValidWhatsAppNumber(value) {
+        if (isPlaceholder(value)) return false;
+        const digits = digitsOnly(value);
+        return digits.length >= 10 && digits.length <= 15;
+      }
+
+      function buildTelHref(value) {
+        if (isPlaceholder(value)) return null;
+        const trimmed = String(value).trim();
+        const digits = digitsOnly(trimmed);
+        if (digits.length < 7) return null;
+        return "tel:" + (trimmed.startsWith("+") ? "+" : "") + digits;
+      }
+
+      function buildWhatsAppUrl(message) {
+        if (!isValidWhatsAppNumber(CONFIG.WHATSAPP_NUMBER)) return null;
+        const cleanNumber = digitsOnly(CONFIG.WHATSAPP_NUMBER);
+        return "https://wa.me/" + cleanNumber + "?text=" + encodeURIComponent(message);
+      }
+
+      function formatConfigValue(key, rawValue, format) {
+        if (rawValue == null) return "";
+        const val = String(rawValue).trim();
+        if (format === "experience" && !isPlaceholder(val)) {
+          return /y[ıi]l/i.test(val) ? val : val + " Yıl";
+        }
+        return val;
+      }
+
+      // İlk adı al (WhatsApp hitabı için)
+      function getFirstName() {
+        const name = String(CONFIG.INSTRUCTOR_NAME || "").trim();
+        if (!name || isPlaceholder(name)) return "";
+        return name.split(/\s+/)[0];
+      }
+
+      // Toast yardımcısı
+      let toastTimer = null;
+      const toastEl = document.getElementById("toast-notice");
+
+      function showToast(text) {
+        if (!toastEl) return;
+        toastEl.textContent = text;
+        toastEl.classList.add("is-visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("is-visible");
+        }, 4200);
+      }
+
+      // 1. CONFIG alanlarını DOM'a bağla
+      function bindConfigToDOM() {
+        const configNodes = document.querySelectorAll("[data-config]");
+        let hasAnyPlaceholder = false;
+
+        configNodes.forEach(function (el) {
+          const key = el.getAttribute("data-config");
+          const format = el.getAttribute("data-config-format");
+          if (!(key in CONFIG)) return;
+
+          const rawValue = CONFIG[key];
+          const displayValue = formatConfigValue(key, rawValue, format);
+          el.textContent = displayValue;
+
+          if (isPlaceholder(rawValue)) {
+            el.classList.add("is-placeholder");
+            hasAnyPlaceholder = true;
+          } else {
+            el.classList.remove("is-placeholder");
+          }
+        });
+
+        // Bilgi tablosu dipnotunu placeholder durumuna göre güncelle
+        const statusNote = document.getElementById("info-status-note");
+        if (statusNote && !hasAnyPlaceholder) {
+          statusNote.textContent =
+            "Güncel müsaitlik ve ders planlaması için WhatsApp veya telefon üzerinden doğrudan iletişime geçebilirsiniz.";
+        }
+
+        // Telefon bağlantıları (tel:)
+        const telHref = buildTelHref(CONFIG.PHONE_DISPLAY);
+        document.querySelectorAll("[data-tel-link]").forEach(function (link) {
+          if (telHref) {
+            link.setAttribute("href", telHref);
+          } else {
+            link.setAttribute("href", "#iletisim");
+            link.addEventListener("click", function (event) {
+              event.preventDefault();
+              showToast(
+                "Telefon numarası henüz eklenmedi. CONFIG.PHONE_DISPLAY alanını doldurduğunuzda arama doğrudan başlar."
+              );
+            });
+          }
+        });
+
+        // Genel WhatsApp CTA bağlantıları (Hero & Mobil alt bar)
+        const firstName = getFirstName();
+        const greeting = firstName ? "Merhaba " + firstName + " Bey," : "Merhaba,";
+        const defaultMsg =
+          greeting +
+          " Bursa'da özel direksiyon eğitimi hakkında bilgi almak istiyorum.";
+        const defaultWaUrl = buildWhatsAppUrl(defaultMsg);
+
+        document.querySelectorAll("[data-wa-link]").forEach(function (link) {
+          if (defaultWaUrl) {
+            link.setAttribute("href", defaultWaUrl);
+            link.setAttribute("target", "_blank");
+            link.setAttribute("rel", "noopener noreferrer");
+          } else {
+            link.setAttribute("href", "#iletisim");
+            link.removeAttribute("target");
+            link.removeAttribute("rel");
+            link.addEventListener("click", function (event) {
+              event.preventDefault();
+              showToast(
+                "WhatsApp numarası henüz tanımlanmadı. CONFIG.WHATSAPP_NUMBER alanını doldurduğunuzda bağlantı doğrudan açılır."
+              );
+              const formSection = document.getElementById("iletisim");
+              if (formSection) formSection.scrollIntoView({ behavior: "smooth" });
+            });
+          }
+        });
+
+        // Güncel yıl
+        const yearEl = document.getElementById("current-year");
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+      }
+
+      // 2. Erişilebilir Tek-Açık SSS Akordeonu
+      function initAccordion() {
+        const accordion = document.getElementById("faq-accordion");
+        if (!accordion) return;
+
+        const items = Array.from(accordion.querySelectorAll(".faq-item"));
+
+        function setItemState(item, open) {
+          const btn = item.querySelector(".faq-trigger");
+          const panel = item.querySelector(".faq-panel-wrap");
+          item.classList.toggle("is-open", open);
+          if (btn) btn.setAttribute("aria-expanded", String(open));
+          if (panel) panel.setAttribute("aria-hidden", String(!open));
+        }
+
+        items.forEach(function (item) {
+          const btn = item.querySelector(".faq-trigger");
+          if (!btn) return;
+
+          btn.addEventListener("click", function () {
+            const willOpen = btn.getAttribute("aria-expanded") !== "true";
+            items.forEach(function (other) {
+              setItemState(other, other === item ? willOpen : false);
+            });
+          });
+        });
+      }
+
+      // 3. Canlı WhatsApp Mesaj Oluşturucu
+      function initWhatsAppBuilder() {
+        const form = document.getElementById("wa-builder-form");
+        const nameInput = document.getElementById("input-name");
+        const phoneInput = document.getElementById("input-phone");
+        const topicSelect = document.getElementById("input-topic");
+        const customWrap = document.getElementById("custom-topic-wrap");
+        const customInput = document.getElementById("input-custom-topic");
+        const previewEl = document.getElementById("wa-preview-text");
+        const noticeEl = document.getElementById("form-notice");
+        const copyBtn = document.getElementById("copy-msg-btn");
+        const copyLabel = document.getElementById("copy-btn-label");
+
+        if (!form || !previewEl) return;
+
+        const CUSTOM_VALUE = "Diğer / Özel İstek";
+
+        function setNotice(message, type) {
+          if (!noticeEl) return;
+          noticeEl.textContent = message;
+          noticeEl.className = "inline-notice is-visible is-" + type;
+        }
+
+        function clearNotice() {
+          if (!noticeEl) return;
+          noticeEl.textContent = "";
+          noticeEl.className = "inline-notice";
+        }
+
+        function composeMessage() {
+          const firstName = getFirstName();
+          const greeting = firstName ? "Merhaba " + firstName + " Bey," : "Merhaba,";
+          const name = nameInput.value.trim();
+          const phone = phoneInput.value.trim();
+          const selectedTopic = topicSelect.value;
+          const customNote = customInput.value.trim();
+
+          const lines = [
+            greeting,
+            "Bursa'da özel direksiyon eğitimi hakkında bilgi almak istiyorum.",
+            ""
+          ];
+
+          if (name) lines.push("Ad Soyad: " + name);
+          if (phone) lines.push("Telefon: " + phone);
+
+          if (selectedTopic === CUSTOM_VALUE) {
+            lines.push(
+              "Çalışmak İstediğim Konu: " + (customNote || "Özel direksiyon eğitimi")
+            );
+          } else {
+            lines.push("Çalışmak İstediğim Konu: " + selectedTopic);
+          }
+
+          lines.push("");
+          lines.push("Uygun olduğunuzda görüşebilir miyiz?");
+          return lines.join("\n");
+        }
+
+        function updatePreview() {
+          const isCustom = topicSelect.value === CUSTOM_VALUE;
+          customWrap.classList.toggle("is-visible", isCustom);
+          previewEl.textContent = composeMessage();
+          clearNotice();
+        }
+
+        nameInput.addEventListener("input", updatePreview);
+        phoneInput.addEventListener("input", updatePreview);
+        topicSelect.addEventListener("change", updatePreview);
+        customInput.addEventListener("input", updatePreview);
+
+        // Kartlardan konuya özel seçerek forma yönlendirme
+        document.querySelectorAll("[data-select-topic]").forEach(function (link) {
+          link.addEventListener("click", function () {
+            const topic = link.getAttribute("data-select-topic");
+            if (topic) {
+              topicSelect.value = topic;
+              updatePreview();
+              setTimeout(function () {
+                if (nameInput && !nameInput.value) {
+                  nameInput.focus({ preventScroll: true });
+                }
+              }, 450);
+            }
+          });
+        });
+
+        // Form gönderimi: WhatsApp'ta aç veya placeholder uyarısı göster
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const message = composeMessage();
+          const waUrl = buildWhatsAppUrl(message);
+
+          if (!waUrl) {
+            setNotice(
+              "WhatsApp numarası henüz tanımlanmadı (CONFIG.WHATSAPP_NUMBER). Numara eklendiğinde mesajınız doğrudan WhatsApp üzerinden açılacaktır; dilerseniz şimdilik \"Mesajı Kopyala\" butonunu kullanabilirsiniz.",
+              "warning"
+            );
+            return;
+          }
+
+          window.open(waUrl, "_blank", "noopener,noreferrer");
+          setNotice(
+            "Mesaj taslağınız hazırlandı ve WhatsApp yeni sekmede açıldı. Açılmazsa açılır pencere iznini kontrol edebilir veya mesajı kopyalayabilirsiniz.",
+            "success"
+          );
+        });
+
+        // Mesajı kopyala butonu
+        if (copyBtn) {
+          copyBtn.addEventListener("click", function () {
+            const text = composeMessage();
+            const markCopied = function () {
+              if (copyLabel) copyLabel.textContent = "Kopyalandı";
+              setNotice("Mesaj taslağı panoya kopyalandı.", "success");
+              setTimeout(function () {
+                if (copyLabel) copyLabel.textContent = "Mesajı Kopyala";
+              }, 2500);
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard
+                .writeText(text)
+                .then(markCopied)
+                .catch(function () {
+                  fallbackCopy(text, markCopied);
+                });
+            } else {
+              fallbackCopy(text, markCopied);
+            }
+          });
+        }
+
+        function fallbackCopy(text, onSuccess) {
+          const area = document.createElement("textarea");
+          area.value = text;
+          area.setAttribute("readonly", "");
+          area.style.position = "absolute";
+          area.style.left = "-9999px";
+          document.body.appendChild(area);
+          area.select();
+          try {
+            document.execCommand("copy");
+            onSuccess();
+          } catch (err) {
+            setNotice("Otomatik kopyalama yapılamadı; mesajı kutudan seçip kopyalayabilirsiniz.", "warning");
+          }
+          document.body.removeChild(area);
+        }
+
+        updatePreview();
+      }
+
+      bindConfigToDOM();
+      initAccordion();
+      initWhatsAppBuilder();
+    })();
+  </script>
+</body>
+</html>
