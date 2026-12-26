@@ -53,7 +53,7 @@
       --shadow-hover: 0 2px 6px rgba(24, 24, 27, 0.05), 0 16px 32px -18px rgba(24, 24, 27, 0.12);
       --container-max: 1120px;
       --header-h: 68px;
-      --mobile-bar-h: 76px;
+      --mobile-bar-h: 88px;
       --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     }
 
@@ -228,6 +228,7 @@
       letter-spacing: -0.03em;
       line-height: 1.18;
       color: var(--ink);
+      text-wrap: balance;
     }
 
     .section-lead {
@@ -237,11 +238,13 @@
       color: var(--ink-secondary);
     }
 
-    /* Placeholder veri göstergesi (dürüstlük kuralı) */
-    .is-placeholder {
-      color: var(--ink-muted);
-      font-weight: 500;
-      font-size: 0.94em;
+    /* Placeholder veri göstergesi (dürüstlük kuralı — onaylanmış değerlerden görsel olarak ayrışır) */
+    .is-placeholder,
+    .info-value.is-placeholder,
+    .quick-value.is-placeholder {
+      color: #63636D;
+      font-weight: 400;
+      font-size: 0.92em;
     }
 
     /* ============================================================
@@ -457,6 +460,7 @@
       line-height: 1.09;
       color: var(--ink);
       max-width: 14ch;
+      text-wrap: balance;
     }
 
     .hero-sub {
@@ -721,7 +725,7 @@
         position: absolute;
         top: 20px;
         left: 20px;
-        right: calc(33.333% + 20px);
+        right: calc(((100% - 64px) / 3) - 20px);
         height: 1px;
         background-color: var(--border-strong);
         z-index: 0;
@@ -756,6 +760,7 @@
       display: grid;
       place-items: center;
       flex-shrink: 0;
+      box-shadow: 0 0 0 6px var(--surface-subtle);
     }
 
     .step-content {
@@ -855,6 +860,7 @@
       line-height: 1.45;
       color: var(--ink);
       word-break: break-word;
+      text-wrap: balance;
     }
 
     .info-footnote {
@@ -929,6 +935,7 @@
       letter-spacing: -0.015em;
       line-height: 1.4;
       color: inherit;
+      text-wrap: balance;
     }
 
     .faq-toggle-icon {
@@ -984,7 +991,7 @@
       display: grid;
       grid-template-columns: 1fr;
       gap: 24px;
-      align-items: start;
+      align-items: stretch;
     }
 
     @media (min-width: 900px) {
@@ -1000,6 +1007,8 @@
       border-radius: var(--radius-lg);
       padding: 24px;
       box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
     }
 
     @media (min-width: 640px) {
@@ -1096,9 +1105,17 @@
     }
 
     .form-helper {
-      margin-top: 16px;
+      margin-top: auto;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
       font-size: 13.5px;
       color: var(--ink-secondary);
+    }
+
+    @media (max-width: 899px) {
+      .form-helper {
+        margin-top: 20px;
+      }
     }
 
     /* Canlı Mesaj Önizleme Kartı */
@@ -1108,6 +1125,8 @@
       border-radius: var(--radius-lg);
       padding: 24px;
       box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
     }
 
     @media (min-width: 640px) {
@@ -1183,7 +1202,8 @@
     }
 
     .preview-actions {
-      margin-top: 18px;
+      margin-top: auto;
+      padding-top: 18px;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -1195,10 +1215,14 @@
 
     .preview-secondary-row {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
+      align-items: stretch;
       gap: 10px;
+    }
+
+    .preview-secondary-row .btn-ghost-sm {
+      width: 100%;
+      min-height: 44px;
     }
 
     .direct-call-link {
@@ -1206,7 +1230,27 @@
       color: var(--ink-secondary);
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
+      min-height: 36px;
+    }
+
+    @media (min-width: 520px) {
+      .preview-secondary-row {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .preview-secondary-row .btn-ghost-sm {
+        width: auto;
+        min-height: 40px;
+      }
+
+      .direct-call-link {
+        justify-content: flex-end;
+      }
     }
 
     .direct-call-link strong {
